@@ -2,7 +2,7 @@ Beginner-friendly notes for learning FastAPI, building simple REST APIs, reading
 
 > **Note:** These notes cover foundational FastAPI concepts and a patient JSON API example. They are not a verified word-for-word transcript of the two linked videos. Add video transcripts/captions if you need exact, timestamped notes from each lecture.
 
-## Table of Contents
+## Table of Contents    
   
 1. [What is FastAPI?](#1-what-is-fastapi)
 2. [What is an API?](#2-what-is-an-api)
